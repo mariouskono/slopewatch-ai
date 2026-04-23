@@ -1,0 +1,87 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="relative min-h-[90vh] flex items-center justify-center overflow-hidden">
+    
+    <div class="absolute inset-0 z-0">
+        <img src="https://images.unsplash.com/photo-1625567673488-28a0a5f6f500?q=80&w=1470&auto=format&fit=crop" alt="Landslide Background" class="w-full h-full object-cover object-center transform scale-105">
+        
+        <div class="absolute inset-0 bg-amber-50/85 dark:bg-darkBg/85 backdrop-blur-[2px] transition-colors duration-300"></div>
+    </div>
+
+    <div class="relative z-10 w-full max-w-5xl px-4 sm:px-6 lg:px-8 flex flex-col items-center text-center mt-10">
+        
+        <div class="opacity-0 animate-fade-in-up [animation-delay:100ms] inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 dark:bg-brand/20 text-brand border border-brand/20 font-semibold text-sm mb-8 shadow-sm backdrop-blur-md">
+            <span class="relative flex h-3 w-3">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-3 w-3 bg-brand"></span>
+            </span>
+            Small Apps for Big Preparedness
+        </div>
+        
+        <h1 class="opacity-0 animate-fade-in-up [animation-delay:300ms] text-5xl sm:text-6xl md:text-7xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6 leading-tight">
+            Intelligent <br class="hidden sm:block">
+            <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand to-orange-500 dark:to-orange-400">
+                Landslide Detection
+            </span>
+            at the Edge.
+        </h1>
+        
+        <p class="opacity-0 animate-fade-in-up [animation-delay:500ms] text-lg sm:text-xl text-slate-700 dark:text-slate-300 mb-10 max-w-3xl leading-relaxed">
+            SlopeWatch AI mentransformasi foto udara dari drone atau kamera warga menjadi sistem peringatan dini yang cerdas. Memanfaatkan arsitektur <strong class="text-slate-900 dark:text-white">YOLOv8-Nano</strong> untuk mengidentifikasi retakan tanah dan anomali lereng secara instan.
+        </p>
+        
+        <div class="opacity-0 animate-fade-in-up [animation-delay:700ms] flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+            
+            <a href="/demo" class="w-full sm:w-auto px-8 py-4 bg-brand hover:bg-brandDark text-white font-bold rounded-2xl transition-all transform hover:scale-105 hover:shadow-[0_0_20px_rgba(245,158,11,0.4)] flex items-center justify-center gap-2 shadow-lg group">
+                <i data-lucide="scan-eye" class="w-5 h-5 group-hover:animate-pulse"></i> 
+                Launch Command Center
+            </a>
+            
+            <a href="https://universe.roboflow.com/deslizamentos/landslide-detection-demo-v2" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-white/80 dark:bg-darkCard/80 backdrop-blur-md hover:bg-amber-50 dark:hover:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-2xl transition-all border border-amber-200 dark:border-slate-700 flex items-center justify-center gap-2 shadow-sm hover:shadow-md">
+                <i data-lucide="database" class="w-5 h-5 text-slate-500 dark:text-slate-400"></i> 
+                Roboflow Dataset
+            </a>
+            
+            <a href="https://www.kaggle.com/code/bertnardomariouskono/slopewatch" target="_blank" class="w-full sm:w-auto px-8 py-4 bg-white/80 dark:bg-darkCard/80 backdrop-blur-md hover:bg-amber-50 dark:hover:bg-slate-800 text-slate-900 dark:text-white font-bold rounded-2xl transition-all border border-amber-200 dark:border-slate-700 flex items-center justify-center gap-2 shadow-sm hover:shadow-md">
+                <i data-lucide="code-2" class="w-5 h-5 text-slate-500 dark:text-slate-400"></i> 
+                AI Architecture
+            </a>
+            
+        </div>
+    </div>
+</div>
+
+<div class="bg-white dark:bg-darkBg border-t border-amber-100 dark:border-slate-800 py-24 transition-colors duration-300">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid md:grid-cols-3 gap-12">
+            
+            <div class="text-center group">
+                <div class="w-16 h-16 mx-auto bg-brand/10 dark:bg-brand/20 rounded-2xl flex items-center justify-center mb-6 transform group-hover:-translate-y-2 transition-transform border border-brand/20">
+                    <i data-lucide="mountain-snow" class="w-8 h-8 text-brand"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Geological Profiling</h3>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Model dilatih khusus untuk mengenali tekstur retakan tanah ekstrem, pohon miring, dan struktur batuan yang labil di area pegunungan.</p>
+            </div>
+
+            <div class="text-center group">
+                <div class="w-16 h-16 mx-auto bg-brand/10 dark:bg-brand/20 rounded-2xl flex items-center justify-center mb-6 transform group-hover:-translate-y-2 transition-transform border border-brand/20">
+                    <i data-lucide="zap" class="w-8 h-8 text-brand"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Edge Inference</h3>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Berjalan sangat cepat tanpa memerlukan GPU mahal. Diekspor dalam format ONNX untuk memaksimalkan efisiensi komputasi CPU.</p>
+            </div>
+
+            <div class="text-center group">
+                <div class="w-16 h-16 mx-auto bg-brand/10 dark:bg-brand/20 rounded-2xl flex items-center justify-center mb-6 transform group-hover:-translate-y-2 transition-transform border border-brand/20">
+                    <i data-lucide="shield-alert" class="w-8 h-8 text-brand"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3">Early Warning System</h3>
+                <p class="text-slate-600 dark:text-slate-400 leading-relaxed">Deteksi instan mengurangi waktu respons kritis, memberikan peringatan visual sebelum pergerakan tanah masif terjadi.</p>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,196 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="relative py-16 md:py-24 overflow-hidden border-b border-amber-200 dark:border-slate-800 transition-colors duration-300">
+    <div class="absolute inset-0 bg-brand/5 dark:bg-brand/10"></div>
+    <div class="absolute top-0 right-0 -mr-20 -mt-20 w-72 h-72 rounded-full bg-brand/20 dark:bg-amber-900/20 blur-3xl"></div>
+    <div class="absolute bottom-0 left-0 -ml-20 -mb-20 w-72 h-72 rounded-full bg-orange-400/20 dark:bg-orange-900/20 blur-3xl"></div>
+    
+    <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center animate-fade-in-up">
+        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white dark:bg-darkCard text-slate-600 dark:text-slate-300 text-sm font-semibold mb-6 border border-amber-200 dark:border-slate-700 shadow-sm">
+            <i data-lucide="microscope" class="w-4 h-4 text-brand"></i> Research & Engineering Log
+        </div>
+        <h1 class="text-4xl md:text-6xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-6">
+            Di Balik Layar <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand to-orange-500">SlopeWatch AI</span>
+        </h1>
+        <p class="text-lg md:text-xl text-slate-700 dark:text-slate-300 leading-relaxed max-w-3xl mx-auto">
+            Dokumentasi komprehensif dari proses rekayasa data, optimasi resolusi visi komputer, hingga metrik evaluasi empiris untuk sistem peringatan dini tanah longsor.
+        </p>
+    </div>
+</div>
+
+<div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 py-16 md:py-24">
+    
+    <section class="mb-20 animate-fade-in-up [animation-delay:200ms]">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-2xl bg-brand/10 dark:bg-brand/20 flex items-center justify-center border border-brand/20 shrink-0 shadow-sm">
+                <span class="text-brand font-extrabold text-xl">1</span>
+            </div>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Latar Belakang & Urgensi</h2>
+        </div>
+        
+        <div class="bg-white dark:bg-darkCard rounded-3xl p-8 md:p-10 border border-amber-100 dark:border-slate-800 shadow-sm transition-colors duration-300">
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Tantangan Geografis Pegunungan</h3>
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-6">
+                Tanah longsor sering kali mematikan karena sifatnya yang terjadi secara tiba-tiba (rapid-onset). Namun, sebelum pergerakan masif terjadi, biasanya muncul tanda-tanda awal seperti <strong>retakan tanah (soil cracks)</strong> atau <strong>pohon dan tiang yang miring anomali</strong>. Kendalanya, memantau area perbukitan yang luas secara manual sangatlah tidak efisien.
+            </p>
+            <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-4">Solusi Visio-Spasial</h3>
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed">
+                SlopeWatch AI diciptakan untuk menjadi "Mata Digital" yang tak kenal lelah. Dengan memproses foto dari <em>drone</em> pemantau atau laporan warga, model <em>Computer Vision</em> dapat mendeteksi pola awal longsor yang sering luput dari pengamatan mata telanjang, memberikan jeda waktu krusial untuk evakuasi.
+            </p>
+        </div>
+    </section>
+
+    <section class="mb-20 animate-fade-in-up [animation-delay:300ms]">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-2xl bg-brand/10 dark:bg-brand/20 flex items-center justify-center border border-brand/20 shrink-0 shadow-sm">
+                <span class="text-brand font-extrabold text-xl">2</span>
+            </div>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Data Pipeline & Cybersecurity</h2>
+        </div>
+        
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="bg-white dark:bg-darkCard rounded-3xl p-8 border border-amber-100 dark:border-slate-800 shadow-sm transition-colors duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10">
+                    <i data-lucide="shield-check" class="w-24 h-24 text-brand"></i>
+                </div>
+                <div class="w-12 h-12 bg-amber-50 dark:bg-slate-800 rounded-xl flex items-center justify-center mb-6 border border-amber-100 dark:border-slate-700 relative z-10">
+                    <i data-lucide="key" class="w-6 h-6 text-brand"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 relative z-10">Kaggle Secrets Integration</h3>
+                <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm relative z-10">
+                    Keamanan kredensial adalah standar industri mutlak. Akuisisi dataset tidak menggunakan tautan URL yang hard-coded, melainkan melalui integrasi API resmi Roboflow yang diotorisasi menggunakan <strong>Kaggle Secrets</strong>. Ini memastikan bahwa API Key tetap terenkripsi dan aman saat *notebook* dipublikasikan.
+                </p>
+            </div>
+            <div class="bg-white dark:bg-darkCard rounded-3xl p-8 border border-amber-100 dark:border-slate-800 shadow-sm transition-colors duration-300 relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-4 opacity-10">
+                    <i data-lucide="box" class="w-24 h-24 text-brand"></i>
+                </div>
+                <div class="w-12 h-12 bg-amber-50 dark:bg-slate-800 rounded-xl flex items-center justify-center mb-6 border border-amber-100 dark:border-slate-700 relative z-10">
+                    <i data-lucide="database" class="w-6 h-6 text-brand"></i>
+                </div>
+                <h3 class="text-xl font-bold text-slate-900 dark:text-white mb-3 relative z-10">Dataset Geologi</h3>
+                <p class="text-slate-600 dark:text-slate-300 leading-relaxed text-sm relative z-10">
+                    Menggunakan <em>Landslide Detection Demo v2</em> yang berfokus pada anomali visual permukaan tanah (Object Detection dengan Bounding Box). Dataset ini mencakup variasi kondisi pencahayaan dan lanskap ekstrem, yang kemudian dikalibrasi formatnya untuk kompatibilitas native YOLOv8.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-20 animate-fade-in-up [animation-delay:400ms]">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-2xl bg-brand/10 dark:bg-brand/20 flex items-center justify-center border border-brand/20 shrink-0 shadow-sm">
+                <span class="text-brand font-extrabold text-xl">3</span>
+            </div>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Arsitektur AI & Resolusi Matriks</h2>
+        </div>
+        
+        <div class="bg-gradient-to-br from-slate-900 to-darkCard rounded-3xl p-8 md:p-10 border border-slate-700 shadow-xl text-white relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-brand/10 rounded-full blur-3xl -mr-20 -mt-20"></div>
+            
+            <div class="flex flex-col md:flex-row gap-8 relative z-10">
+                <div class="md:w-1/2">
+                    <h3 class="text-2xl font-bold text-brand mb-4">Mengapa YOLOv8 Nano?</h3>
+                    <p class="text-slate-300 leading-relaxed text-sm mb-6">
+                        Peringatan dini membutuhkan eksekusi cepat di perangkat <em>Edge</em> (seperti laptop posko atau mini-PC). Varian <strong>Nano (yolov8n.pt)</strong> dipilih karena ukuran bobotnya yang sangat ringan, memungkinkannya berjalan tanpa akselerator GPU eksternal.
+                    </p>
+                    <div class="inline-flex items-center gap-2 bg-slate-800 px-3 py-1.5 rounded-lg border border-slate-700 text-xs text-amber-400 font-mono">
+                        ~3.0 Million Parameters
+                    </div>
+                </div>
+                
+                <div class="md:w-1/2 bg-white/5 backdrop-blur-sm rounded-2xl p-6 border border-white/10">
+                    <h4 class="text-lg font-bold text-white mb-3 flex items-center gap-2">
+                        <i data-lucide="maximize" class="w-5 h-5 text-brand"></i> Optimasi Resolusi: imgsz=640
+                    </h4>
+                    <p class="text-slate-300 text-sm leading-relaxed mb-4">
+                        Meskipun menurunkan matriks ke 320x320 px dapat mendongkrak FPS (Frame Rate), hal itu akan menghancurkan fitur spasial (rabun jauh). Retakan rambut pada tanah atau pergeseran lereng tipis akan hilang saat proses kompresi (interpolasi).
+                    </p>
+                    <p class="text-slate-300 text-sm leading-relaxed">
+                        <strong>The Strategic Trade-off:</strong> Kita mempertahankan <code>imgsz=640</code> selama fase pelatihan dan inferensi ONNX. Ini mengorbankan sedikit kecepatan komputasi demi <strong>ketajaman deteksi maksimal</strong> pada anomali geologis mikroskopis.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="mb-20 animate-fade-in-up [animation-delay:500ms]">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-2xl bg-amber-500/10 dark:bg-amber-500/20 flex items-center justify-center border border-amber-500/30 shrink-0 shadow-sm">
+                <span class="text-brand font-extrabold text-xl">4</span>
+            </div>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Evaluasi Empiris (Metrics Analysis)</h2>
+        </div>
+        
+        <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
+            Dalam pelatihan, mekanisme <em>EarlyStopping</em> dipicu pada Epoch ke-29 untuk mencegah <em>Overfitting</em> (menghafal dataset). Bobot terbaik diambil dari Epoch ke-19. Evaluasi empiris akhir menunjukkan hasil sebagai berikut:
+        </p>
+
+        <div class="grid sm:grid-cols-3 gap-6 mb-8">
+            <div class="bg-white dark:bg-darkCard p-6 rounded-2xl border border-amber-100 dark:border-slate-800 text-center shadow-sm">
+                <div class="text-4xl font-extrabold text-emerald-500 mb-2">71.4%</div>
+                <div class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">Precision (P)</div>
+            </div>
+            <div class="bg-white dark:bg-darkCard p-6 rounded-2xl border border-amber-100 dark:border-slate-800 text-center shadow-sm">
+                <div class="text-4xl font-extrabold text-orange-500 mb-2">43.8%</div>
+                <div class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">Recall (R)</div>
+            </div>
+            <div class="bg-white dark:bg-darkCard p-6 rounded-2xl border border-amber-100 dark:border-slate-800 text-center shadow-sm">
+                <div class="text-4xl font-extrabold text-brand mb-2">56.3%</div>
+                <div class="text-sm font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider">mAP@50</div>
+            </div>
+        </div>
+
+        <div class="bg-amber-50 dark:bg-amber-950/20 border-l-4 border-brand rounded-r-2xl p-6 md:p-8">
+            <div class="flex items-center gap-3 mb-3">
+                <i data-lucide="bar-chart-2" class="w-6 h-6 text-brand"></i>
+                <h3 class="text-lg font-bold text-slate-900 dark:text-white">Interpretasi MVP</h3>
+            </div>
+            <p class="text-slate-700 dark:text-slate-300 text-sm leading-relaxed">
+                Tingkat <strong>Precision (71.4%)</strong> adalah pencapaian luar biasa untuk model Nano. Ini berarti, saat sistem membunyikan alarm longsor, 7 dari 10 alarm tersebut adalah benar (meminimalisir <em>False Alarm</em> yang dapat memicu kepanikan warga). Meskipun <strong>Recall</strong> masih di 43.8% (beberapa tanda minor mungkin terlewat), metrik ini sudah sangat layak untuk membuktikan konsep <em>Minimum Viable Product</em> (MVP) pada purwarupa peringatan dini.
+            </p>
+        </div>
+    </section>
+
+    <section class="mb-10 animate-fade-in-up [animation-delay:600ms]">
+        <div class="flex items-center gap-4 mb-8">
+            <div class="w-12 h-12 rounded-2xl bg-brand/10 dark:bg-brand/20 flex items-center justify-center border border-brand/20 shrink-0 shadow-sm">
+                <span class="text-brand font-extrabold text-xl">5</span>
+            </div>
+            <h2 class="text-3xl font-bold text-slate-900 dark:text-white">Deployment via Docker & ONNX</h2>
+        </div>
+        
+        <div class="bg-white dark:bg-darkCard rounded-3xl p-8 border border-amber-100 dark:border-slate-800 shadow-sm transition-colors duration-300">
+            <p class="text-slate-600 dark:text-slate-300 leading-relaxed mb-8">
+                Model YOLOv8 dibekukan ke dalam format komputasi universal <strong>ONNX (Open Neural Network Exchange)</strong>. Ini memangkas *overhead* PyTorch secara signifikan saat inferensi.
+            </p>
+
+            <div class="grid sm:grid-cols-3 gap-6">
+                <div class="text-center p-6 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border border-slate-100 dark:border-slate-700/50">
+                    <i data-lucide="server" class="w-8 h-8 mx-auto text-brand mb-4"></i>
+                    <h4 class="font-bold text-slate-900 dark:text-white mb-2">Flask + Gunicorn</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Micro-framework ringan yang memuat ONNX ke memori CPU untuk melayani request inferensi via REST API secara real-time.</p>
+                </div>
+                <div class="text-center p-6 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border border-slate-100 dark:border-slate-700/50">
+                    <i data-lucide="layout" class="w-8 h-8 mx-auto text-cyan-500 mb-4"></i>
+                    <h4 class="font-bold text-slate-900 dark:text-white mb-2">Tailwind CSS UI</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Desain antarmuka <em>Utility-first</em> dengan adaptabilitas Mobile dan <em>Native Dark Mode</em> untuk pengalaman pengguna kelas atas.</p>
+                </div>
+                <div class="text-center p-6 bg-slate-50 dark:bg-slate-800/50 rounded-2xl border border-slate-100 dark:border-slate-700/50">
+                    <i data-lucide="container" class="w-8 h-8 mx-auto text-blue-500 mb-4"></i>
+                    <h4 class="font-bold text-slate-900 dark:text-white mb-2">Containerization</h4>
+                    <p class="text-xs text-slate-500 dark:text-slate-400">Lingkungan terisolasi menggunakan Dockerfile berbasis Python 3.10-slim dengan integrasi OpenCV Headless untuk skalabilitas.</p>
+                </div>
+            </div>
+            
+            <div class="mt-10 text-center">
+                <a href="/demo" class="inline-flex items-center gap-2 px-8 py-4 bg-slate-900 dark:bg-brand text-white font-bold rounded-2xl hover:scale-105 transition-transform shadow-lg hover:shadow-[0_0_20px_rgba(245,158,11,0.3)]">
+                    <i data-lucide="scan-eye" class="w-5 h-5"></i> Buka Command Center
+                </a>
+            </div>
+        </div>
+    </section>
+
+</div>
+
+{% endblock %}

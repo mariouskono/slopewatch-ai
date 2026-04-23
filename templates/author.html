@@ -1,0 +1,66 @@
+{% extends 'base.html' %}
+{% block content %}
+
+<div class="min-h-[85vh] flex items-center justify-center py-16 px-4 sm:px-6 lg:px-8 relative overflow-hidden">
+    
+    <div class="absolute top-1/4 left-1/4 w-[30rem] h-[30rem] bg-brand/10 dark:bg-amber-700/20 rounded-full blur-[100px] -z-10 animate-pulse"></div>
+    <div class="absolute bottom-1/4 right-1/4 w-[30rem] h-[30rem] bg-orange-500/10 dark:bg-red-900/20 rounded-full blur-[100px] -z-10 animate-pulse" style="animation-delay: 2s;"></div>
+
+    <div class="w-full max-w-4xl relative z-10 animate-fade-in-up">
+        
+        <div class="bg-white/80 dark:bg-darkCard/80 backdrop-blur-xl rounded-[2.5rem] p-8 md:p-16 shadow-2xl border border-amber-100 dark:border-slate-700/50 text-center relative overflow-hidden transition-colors duration-300">
+            
+            <div class="absolute top-0 left-0 w-full h-2 bg-gradient-to-r from-amber-400 via-orange-500 to-red-500"></div>
+
+            <div class="relative inline-block mb-8 mt-4 group">
+                <div class="absolute inset-0 bg-brand/30 dark:bg-brand/40 rounded-full blur-xl transform scale-110 group-hover:scale-125 transition-transform duration-500"></div>
+                
+                <img src="{{ url_for('static', filename='profilepic.jpg') }}" onerror="this.src='https://ui-avatars.com/api/?name=Uno&background=f59e0b&color=fff&size=256'" alt="Bertnardo Mario Uskono" class="relative w-36 h-36 md:w-44 md:h-44 object-cover rounded-full border-4 border-white dark:border-darkCard shadow-xl mx-auto z-10 transition-transform duration-500 group-hover:scale-105">
+            </div>
+
+            <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 dark:text-white tracking-tight mb-4">
+                Bertnardo Mario Uskono
+            </h1>
+            
+            <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand/10 dark:bg-brand/20 text-brand text-sm font-bold uppercase tracking-widest mb-8 border border-brand/20 shadow-sm">
+                <i data-lucide="code-2" class="w-4 h-4"></i> AI Researcher & CS Student
+            </div>
+
+            <p class="text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-2xl mx-auto mb-12">
+                Mahasiswa tingkat akhir Ilmu Komputer di <strong class="text-slate-900 dark:text-white">Universitas Bhayangkara Jakarta Raya</strong>. Berfokus pada implementasi <em>Data Science</em>, <em>Artificial Intelligence</em>, dan <em>Machine Learning</em>. Melalui pengembangan SlopeWatch AI, visi teknologinya sederhana: <br>
+                <em class="block mt-4 text-slate-500 dark:text-slate-400 font-medium">"Teknologi 100% harus bisa memecahkan masalah nyata dan menyelamatkan nyawa, bukan sekadar algoritma tak kasat mata di balik layar."</em>
+            </p>
+
+            <div class="flex flex-wrap justify-center gap-4 relative z-10">
+                
+                <a href="https://github.com/mariouskono" target="_blank" class="flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-200 dark:hover:bg-slate-700 hover:text-slate-900 dark:hover:text-white transition-all transform hover:-translate-y-1.5 hover:shadow-lg shadow-sm border border-transparent dark:border-slate-700">
+                    <i data-lucide="github" class="w-5 h-5"></i> <span class="font-semibold hidden sm:block">GitHub</span>
+                </a>
+                
+                <a href="https://kaggle.com/bertnardomariouskono" target="_blank" class="flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-[#20BEFF]/10 dark:bg-[#20BEFF]/20 text-[#20BEFF] hover:bg-[#20BEFF]/20 dark:hover:bg-[#20BEFF]/30 transition-all transform hover:-translate-y-1.5 hover:shadow-[0_10px_20px_rgba(32,190,255,0.2)] shadow-sm border border-[#20BEFF]/20">
+                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.825 23.859c-.022.092-.117.141-.281.141h-3.139c-.187 0-.351-.082-.492-.248l-5.178-6.089-1.448 1.474V23.53c0 .312-.142.47-.422.47H5.28c-.281 0-.422-.158-.422-.47V.467c0-.311.141-.468.422-.468h2.585c.28 0 .422.157.422.468v15.463l6.096-6.19c.14-.14.304-.21.492-.21h3.35c.164 0 .258.046.281.14.024.093 0 .175-.07.245L11.53 16.54l7.225 7.073c.07.07.094.152.07.246z"/></svg>
+                    <span class="font-semibold hidden sm:block">Kaggle</span>
+                </a>
+                
+                <a href="https://huggingface.co/mariouskono" target="_blank" class="flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-yellow-50 dark:bg-yellow-900/20 text-yellow-600 dark:text-yellow-400 hover:bg-yellow-100 dark:hover:bg-yellow-900/40 transition-all transform hover:-translate-y-1.5 hover:shadow-[0_10px_20px_rgba(234,179,8,0.2)] shadow-sm border border-yellow-200/50 dark:border-yellow-800/50">
+                    <span class="font-bold text-xl leading-none">🤗</span> <span class="font-semibold hidden sm:block">Hugging Face</span>
+                </a>
+                
+                <a href="https://instagram.com/mario.uskono" target="_blank" class="flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-pink-50 dark:bg-pink-900/20 text-pink-600 dark:text-pink-400 hover:bg-pink-100 dark:hover:bg-pink-900/40 transition-all transform hover:-translate-y-1.5 hover:shadow-[0_10px_20px_rgba(236,72,153,0.2)] shadow-sm border border-pink-200/50 dark:border-pink-800/50">
+                    <i data-lucide="instagram" class="w-5 h-5"></i> <span class="font-semibold hidden sm:block">Instagram</span>
+                </a>
+                
+                <a href="https://mariouskono.netlify.app" target="_blank" class="flex items-center gap-2 px-6 py-3.5 rounded-2xl bg-brand/10 dark:bg-brand/20 text-brand hover:bg-brand/20 dark:hover:bg-brand/30 transition-all transform hover:-translate-y-1.5 hover:shadow-[0_10px_20px_rgba(245,158,11,0.2)] shadow-sm border border-brand/20">
+                    <i data-lucide="globe" class="w-5 h-5"></i> <span class="font-semibold hidden sm:block">Website</span>
+                </a>
+                
+            </div>
+        </div>
+        
+        <div class="text-center mt-8 text-slate-500 dark:text-slate-400 text-sm font-medium animate-fade-in-up [animation-delay:200ms]">
+            <p>Membangun ketangguhan sistem deteksi bersama untuk masa depan Indonesia yang lebih aman.</p>
+        </div>
+        
+    </div>
+</div>
+{% endblock %}
